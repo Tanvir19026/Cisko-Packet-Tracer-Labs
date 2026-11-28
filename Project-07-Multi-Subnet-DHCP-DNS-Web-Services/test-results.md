@@ -15,13 +15,13 @@ The project configuration has been prepared for documentation. Attach the corres
 
 ## Submitted connectivity screenshot
 
-The submitted command-prompt screenshot shows successful replies (4 sent, 4 received, 0% loss) for each of these tests:
+The command-prompt screenshot shared in the conversation shows successful replies (4 sent, 4 received, 0% loss) for each of these tests:
 
 - `ping 192.168.10.2`
 - `ping www.rafi.com` — resolved to `192.168.10.2`
 - `ping www.test.com` — resolved to `192.168.10.2`
 
-These results confirm reachability to the Server2 IP and successful name resolution for the two shown names from the PC used for the screenshot. The source PC and its subnet are not visible, so this screenshot alone does not verify DHCP relay or remote-LAN routing. The connectivity screenshot is stored at [screenshots/connectivity-tests.png](screenshots/connectivity-tests.png).
+These results confirm reachability to the Server2 IP and successful name resolution for the two shown names from the PC used for the screenshot. The source PC and its subnet are not visible, so this screenshot alone does not verify DHCP relay or remote-LAN routing. To add this evidence to the repository, upload the screenshot as `screenshots/connectivity-tests.png`.
 
 ## Notes
 
