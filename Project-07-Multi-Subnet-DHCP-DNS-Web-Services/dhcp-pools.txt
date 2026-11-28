@@ -1,0 +1,35 @@
+Project 07 - Server2 DHCP Pool Reference
+
+Server2 static IP: 192.168.10.2/24
+Default gateway: 192.168.10.1
+DNS server: 192.168.10.2
+DHCP service: ON
+
+Pool 1
+Pool name: serverPool
+Default gateway: 192.168.10.1
+DNS server: 192.168.10.2
+Start IP: 192.168.10.10
+Subnet mask: 255.255.255.0
+Maximum users: 10
+
+Pool 2
+Pool name: serverPool2
+Default gateway: 192.168.20.1
+DNS server: 192.168.10.2
+Start IP: 192.168.20.10
+Subnet mask: 255.255.255.0
+Maximum users: 10
+
+Pool 3
+Pool name: serverPool3
+Default gateway: 192.168.30.1
+DNS server: 192.168.10.2
+Start IP: 192.168.30.10
+Subnet mask: 255.255.255.0
+Maximum users: 10
+
+Router relay configuration for remote client LANs:
+ip helper-address 192.168.10.2
+
+The helper address is added on the router interfaces connected to LAN 2 and LAN 3. LAN 1 clients share the server subnet and do not require DHCP relay.
