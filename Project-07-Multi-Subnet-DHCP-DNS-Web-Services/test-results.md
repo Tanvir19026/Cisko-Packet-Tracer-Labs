@@ -12,7 +12,7 @@ The project configuration has been prepared for documentation. Tests marked Pass
 | TC-06 | DNS lookup from remote LAN | www.rafi.com resolves to 192.168.10.2 | Pending evidence | screenshots/dns-lookup.png |
 | TC-07 | Domain ping from remote LAN | Ping www.rafi.com succeeds | Pending evidence | screenshots/connectivity-tests.png |
 | TC-08 | HTTP access from remote LAN | http://www.rafi.com loads the Server2 page | Pending evidence | screenshots/http-browser.png |
-| TC-09 | Ping Server2 by IP from the PC shown in the submitted screenshot | 192.168.10.2 replies 4/4 with 0% loss | Pass (shared screenshot) | Conversation screenshot; upload as screenshots/connectivity-tests.png |
+| TC-09 | Ping Server2 by IP from the PC shown in the submitted screenshot | 192.168.10.2 replies 4/4 with 0% loss | Pass (shared screenshot) | screenshots/output.png |
 | TC-10 | Ping Server2 by DNS names from the PC shown in the submitted screenshot | www.rafi.com and www.test.com both resolve to 192.168.10.2 and reply 4/4 | Pass (shared screenshot) | Conversation screenshot; upload as screenshots/connectivity-tests.png |
 
 ## Submitted connectivity screenshot
@@ -23,7 +23,7 @@ The command-prompt screenshot shared in the conversation shows successful replie
 - `ping www.rafi.com` — resolved to `192.168.10.2`
 - `ping www.test.com` — resolved to `192.168.10.2`
 
-These results confirm reachability to the Server2 IP and successful name resolution for the two shown names from the PC used for the screenshot. The source PC and its subnet are not visible, so this screenshot alone does not verify DHCP relay or remote-LAN routing. To add this evidence to the repository, upload the screenshot as `screenshots/connectivity-tests.png`.
+These results confirm reachability to the Server2 IP and successful name resolution for the two shown names from the PC used for the screenshot. The source PC and its subnet are not visible, so this screenshot alone does not verify DHCP relay or remote-LAN routing. The screenshot is committed in the repository as `screenshots/output.png` and embedded in the README.
 
 ## Notes
 
