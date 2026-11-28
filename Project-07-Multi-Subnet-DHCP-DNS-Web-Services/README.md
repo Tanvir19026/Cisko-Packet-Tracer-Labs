@@ -241,7 +241,7 @@ Project-07-Multi-Subnet-DHCP-DNS-Web-Services/
 ~~~
 
 - `topology.pkt` — Packet Tracer simulation file (to be added).
-- `screenshots/` — topology, service configuration, and verification evidence (to be added).
+- `screenshots/` — topology, service configuration, and verification evidence (upload paths are listed in [UPLOAD_CHECKLIST.md](UPLOAD_CHECKLIST.md)).
 
 ## Learning Outcomes
 
