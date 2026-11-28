@@ -12,6 +12,7 @@ Hands-on Cisco Packet Tracer labs covering switching, VLANs, redundancy, Layer 2
 | `04-PortFast-and-BPDU-Guard` | Edge-port protection and BPDU Guard |
 | `05-Port-Security` | Sticky MAC learning, violation detection and recovery |
 | `Project-06-DHCP-Server-and-Relay` | Centralized DHCP, multiple LANs, DHCP relay and DORA |
+| `Project-07-Multi-Subnet-DHCP-DNS-Web-Services` | Three-subnet routing, centralized multi-pool DHCP, DHCP relay, DNS and HTTP |
 
 Each project folder contains its own explanation, configuration commands, verification steps, and Packet Tracer activity where available.
 
