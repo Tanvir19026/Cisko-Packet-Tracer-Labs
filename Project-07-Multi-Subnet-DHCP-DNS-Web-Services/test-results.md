@@ -1,6 +1,6 @@
 # Project 07 - Test Results
 
-The project configuration has been prepared for documentation. Attach the corresponding Packet Tracer screenshots or command outputs before changing a test status to Pass or Fail.
+The project configuration has been prepared for documentation. Tests marked Pass are supported by the screenshot shared in the conversation. Other tests remain pending until additional screenshots or command outputs are uploaded.
 
 | Test ID | Test | Expected result | Status | Evidence |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@ The project configuration has been prepared for documentation. Attach the corres
 | TC-06 | DNS lookup from remote LAN | www.rafi.com resolves to 192.168.10.2 | Pending evidence | screenshots/dns-lookup.png |
 | TC-07 | Domain ping from remote LAN | Ping www.rafi.com succeeds | Pending evidence | screenshots/connectivity-tests.png |
 | TC-08 | HTTP access from remote LAN | http://www.rafi.com loads the Server2 page | Pending evidence | screenshots/http-browser.png |
+| TC-09 | Ping Server2 by IP from the PC shown in the submitted screenshot | 192.168.10.2 replies 4/4 with 0% loss | Pass (shared screenshot) | Conversation screenshot; upload as screenshots/connectivity-tests.png |
+| TC-10 | Ping Server2 by DNS names from the PC shown in the submitted screenshot | www.rafi.com and www.test.com both resolve to 192.168.10.2 and reply 4/4 | Pass (shared screenshot) | Conversation screenshot; upload as screenshots/connectivity-tests.png |
 
 ## Submitted connectivity screenshot
 
