@@ -34,9 +34,7 @@ Each switch connects to a separate router interface, so each LAN is a separate I
 
 ### Topology screenshot
 
-Save the Packet Tracer topology screenshot as `screenshots/topology.png`.
-
-![Multi-subnet network topology](screenshots/topology.png)
+The topology is described above and is included in the Packet Tracer activity file. A topology image has not yet been uploaded to this folder.
 
 ## IPv4 Addressing Plan
 
@@ -101,9 +99,7 @@ The command `ip helper-address 192.168.10.2` belongs on each router interface re
 - LAN 2 and LAN 3 clients are in different subnets, so relay is configured on G0/1 and G0/2.
 - The helper address is the **DHCP server IP**, not the router gateway IP.
 
-Add the router verification screenshot as `screenshots/router-interface.png`.
-
-![Router interface status](screenshots/router-interface.png)
+**Router interface screenshot:** pending upload.
 
 ## Server2 Configuration
 
@@ -132,9 +128,7 @@ Open **Server2 → Services → DHCP**, turn DHCP service ON, and create three d
 
 For remote clients, the relay information identifies the subnet so Server2 can select the correct pool.
 
-Add the DHCP pools screenshot as `screenshots/dhcp-pools.png`.
-
-![Central DHCP pool configuration](screenshots/dhcp-pools.png)
+**DHCP pools screenshot:** pending upload.
 
 ## DNS Configuration
 
@@ -157,9 +151,9 @@ nslookup www.rafi.com
 
 Expected mapping: `www.rafi.com` resolves to `192.168.10.2`.
 
-Add the DNS configuration screenshot as `screenshots/dns-record.png`.
+### Submitted DNS screenshot
 
-![DNS A record configuration](screenshots/dns-record.png)
+![DNS service and A record configuration](screenshots/dns.png)
 
 ## HTTP Web Service
 
@@ -173,9 +167,7 @@ http://www.rafi.com
 
 The client should resolve the name through DNS and load the HTTP page hosted on Server2.
 
-Add the browser screenshot as `screenshots/http-browser.png`.
-
-![HTTP website accessed by a client](screenshots/http-browser.png)
+**HTTP browser screenshot:** pending upload.
 
 ## Client Configuration
 
@@ -213,13 +205,15 @@ ping www.rafi.com
 
 Also test client-to-client connectivity between all three LANs and browse to `http://www.rafi.com` from a client in LAN 2 and LAN 3.
 
-Add the final connectivity screenshot as `screenshots/connectivity-tests.png`.
+### Submitted connectivity screenshot
 
-![Connectivity and DNS test results](screenshots/connectivity-tests.png)
+![Ping and DNS-name connectivity test output](screenshots/output.png)
+
+The submitted output shows four successful replies (4/4, 0% packet loss) for `192.168.10.2`, `www.rafi.com`, and `www.test.com`. The source PC and its subnet are not visible, so this evidence confirms server reachability and DNS-name resolution from that PC, but does not by itself prove DHCP relay or remote-LAN routing.
 
 ## Test Results and Evidence
 
-See [test-results.md](test-results.md). Evidence is marked pending until screenshots or command outputs are added. An expected result is not recorded as a verified result.
+See [test-results.md](test-results.md) for the recorded results. Only the tests supported by the submitted connectivity screenshot are marked as passed; DHCP lease, remote-LAN, router-interface, and HTTP browser evidence remains pending.
 
 ## Project Structure
 
@@ -232,16 +226,14 @@ Project-07-Multi-Subnet-DHCP-DNS-Web-Services/
 ├── dhcp-pools.txt
 ├── test-results.md
 └── screenshots/
-    ├── topology.png
-    ├── router-interface.png
-    ├── dhcp-pools.png
-    ├── dns-record.png
-    ├── http-browser.png
-    └── connectivity-tests.png
+    ├── dns.png
+    └── output.png
 ~~~
 
 - `topology.pkt` — Packet Tracer simulation file (to be added).
-- `screenshots/` — topology, service configuration, and verification evidence (upload paths are listed in [UPLOAD_CHECKLIST.md](UPLOAD_CHECKLIST.md)).
+- `screenshots/dns.png` — submitted DNS configuration screenshot.
+- `screenshots/output.png` — submitted ping and DNS-name test output.
+- Additional evidence screenshots are listed in [UPLOAD_CHECKLIST.md](UPLOAD_CHECKLIST.md).
 
 ## Learning Outcomes
 
