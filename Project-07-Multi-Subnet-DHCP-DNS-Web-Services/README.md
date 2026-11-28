@@ -145,6 +145,7 @@ Create this A record:
 | Name | Record type | Address |
 |---|---|---|
 | `www.rafi.com` | A Record | `192.168.10.2` |
+| `www.test.com` | A Record | `192.168.10.2` |
 
 All three DHCP pools distribute `192.168.10.2` as the DNS server address.
 
