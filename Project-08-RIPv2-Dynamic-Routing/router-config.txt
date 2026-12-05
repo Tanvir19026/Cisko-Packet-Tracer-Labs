@@ -1,0 +1,72 @@
+RIPv2 Dynamic Routing Lab — Router Configuration Reference
+
+R1
+--
+interface gigabitEthernet 0/0
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+!
+interface gigabitEthernet 0/1
+ ip address 10.0.12.1 255.255.255.252
+ no shutdown
+!
+router rip
+ version 2
+ no auto-summary
+ network 192.168.10.0
+ network 10.0.0.0
+
+R2
+--
+interface gigabitEthernet 0/0
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+!
+interface gigabitEthernet 0/1
+ ip address 10.0.12.2 255.255.255.252
+ no shutdown
+!
+interface gigabitEthernet 0/2
+ ip address 10.0.23.1 255.255.255.252
+ no shutdown
+!
+router rip
+ version 2
+ no auto-summary
+ network 192.168.20.0
+ network 10.0.0.0
+
+R3
+--
+interface gigabitEthernet 0/0
+ ip address 192.168.30.1 255.255.255.0
+ no shutdown
+!
+interface gigabitEthernet 0/1
+ ip address 10.0.23.2 255.255.255.252
+ no shutdown
+!
+router rip
+ version 2
+ no auto-summary
+ network 192.168.30.0
+ network 10.0.0.0
+
+Verification
+------------
+show cdp neighbors
+show ip interface brief
+show ip protocols
+show ip route
+show ip route rip
+show ip rip database
+
+R2-R3 failure simulation (on R2)
+--------------------------------
+interface gigabitEthernet 0/2
+ shutdown
+
+Restore the link (on R2)
+------------------------
+interface gigabitEthernet 0/2
+ no shutdown
