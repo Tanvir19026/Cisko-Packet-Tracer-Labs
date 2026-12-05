@@ -214,7 +214,7 @@ Project-08-RIPv2-Dynamic-Routing/
 ├── ip-addressing.txt
 ├── test-results.md
 ├── UPLOAD_CHECKLIST.md
-├── topology.pkt                 # pending upload
+├── topology.pkt              
 └── screenshots/
     ├── topology.png
     ├── pc0-connectivity-tests.png
